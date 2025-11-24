@@ -1,0 +1,277 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@edumanage.edu",
+      "password": "password123",
+      "role": "admin",
+      "avatar": "A",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "John Doe",
+      "email": "john.doe@edumanage.edu",
+      "password": "password123",
+      "role": "staff",
+      "subject": "Mathematics",
+      "avatar": "JD",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Emma Smith",
+      "email": "emma.smith@edumanage.edu",
+      "password": "password123",
+      "role": "student",
+      "grade": "Grade 11",
+      "studentId": "S2024001",
+      "avatar": "ES",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "4",
+      "name": "Parent Smith",
+      "email": "parent.smith@edumanage.edu",
+      "password": "password123",
+      "role": "parent",
+      "children": [
+        3
+      ],
+      "avatar": "PS",
+      "createdAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "admissions": [
+    {
+      "id": "1",
+      "firstName": "Michael",
+      "lastName": "Johnson",
+      "email": "michael.johnson@example.com",
+      "phone": "+1234567890",
+      "birthDate": "2008-05-15",
+      "grade": "Grade 10",
+      "program": "STEM Program",
+      "message": "Interested in science and technology programs",
+      "status": "approved",
+      "submittedAt": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "firstName": "Sarah",
+      "lastName": "Williams",
+      "email": "sarah.w@example.com",
+      "phone": "+1234567891",
+      "birthDate": "2007-08-22",
+      "grade": "Grade 11",
+      "program": "Arts & Design",
+      "message": "Passionate about visual arts and design",
+      "status": "approved",
+      "submittedAt": "2024-01-14T14:20:00Z"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Robert Brown",
+      "email": "robert.b@example.com",
+      "subject": "Admission Inquiry",
+      "message": "I would like to know more about the admission process",
+      "status": "new",
+      "submittedAt": "2024-01-16T09:15:00Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "3",
+      "name": "Emma Smith",
+      "email": "emma.smith@edumanage.edu",
+      "grade": "Grade 11",
+      "studentId": "S2024001",
+      "attendance": 96,
+      "courses": [
+        "Mathematics",
+        "Physics",
+        "English Literature",
+        "Computer Science"
+      ],
+      "enrolledAt": "2023-09-01T00:00:00Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "Mathematics",
+      "code": "MATH101",
+      "teacherId": 2,
+      "gradeLevel": "Grade 11",
+      "schedule": "Mon, Wed, Fri 8:00-9:30",
+      "room": "Room 201"
+    },
+    {
+      "id": "2",
+      "name": "Physics",
+      "code": "PHYS201",
+      "teacherId": 2,
+      "gradeLevel": "Grade 11",
+      "schedule": "Tue, Thu 9:45-11:15",
+      "room": "Room 305"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "1",
+      "title": "Algebra Quiz",
+      "courseId": 1,
+      "dueDate": "2024-01-20",
+      "totalPoints": 100,
+      "description": "Basic algebra concepts and equations",
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "title": "Physics Lab Report",
+      "courseId": 2,
+      "dueDate": "2024-01-22",
+      "totalPoints": 100,
+      "description": "Quantum mechanics experiment analysis",
+      "status": "active"
+    }
+  ],
+  "grades": [
+    {
+      "id": "1",
+      "studentId": 3,
+      "assignmentId": 1,
+      "courseId": 1,
+      "grade": 92,
+      "letterGrade": "A-",
+      "submittedAt": "2024-01-15T00:00:00Z",
+      "gradedAt": "2024-01-16T00:00:00Z"
+    }
+  ],
+
+
+  "enrollments": [
+  {
+    "id": 1,
+    "studentId": 3,
+    "courseId": 1
+  },
+  {
+    "id": 2,
+    "studentId": 3,
+    "courseId": 2
+  }
+],
+
+
+"staff": [
+  {
+    "id": 2,
+    "userId": 2,
+    "subjects": ["Mathematics", "Advanced Math"],
+    "classes": ["Grade 10-A", "Grade 11-B", "Grade 9-C"],
+    "office": "Room 205",
+    "phoneExtension": "456"
+  }
+],
+"classes": [
+  {
+    "id": 1,
+    "name": "Grade 10-A Mathematics",
+    "teacherId": 2,
+    "subject": "Mathematics",
+    "schedule": "Mon, Wed, Fri 8:00-9:30",
+    "room": "Room 201",
+    "studentCount": 28
+  },
+  {
+    "id": 2,
+    "name": "Grade 11-B Advanced Math",
+    "teacherId": 2,
+    "subject": "Advanced Math",
+    "schedule": "Tue, Thu 9:45-11:15",
+    "room": "Room 205",
+    "studentCount": 22
+  }
+],
+"studentAssignments": [
+  {
+    "id": 1,
+    "assignmentId": 1,
+    "studentId": 3,
+    "submitted": true,
+    "submittedAt": "2024-01-18T14:30:00Z",
+    "grade": 92,
+    "feedback": "Excellent work!"
+  },
+  {
+    "id": 2,
+    "assignmentId": 1,
+    "studentId": 4,
+    "submitted": false,
+    "submittedAt": null,
+    "grade": null,
+    "feedback": null
+  }
+],
+
+
+
+"studentEnrollments": [
+  {
+    "id": 1,
+    "studentId": 3,
+    "courseId": 1,
+    "enrolledAt": "2023-09-01T00:00:00Z",
+    "currentGrade": "A-"
+  },
+  {
+    "id": 2,
+    "studentId": 3,
+    "courseId": 2,
+    "enrolledAt": "2023-09-01T00:00:00Z",
+    "currentGrade": "B+"
+  }
+],
+"attendance": [
+  {
+    "id": 1,
+    "studentId": 3,
+    "date": "2024-01-15",
+    "status": "present",
+    "courseId": 1
+  },
+  {
+    "id": 2,
+    "studentId": 3,
+    "date": "2024-01-16",
+    "status": "present",
+    "courseId": 2
+  }
+],
+"submissions": [
+  {
+    "id": 1,
+    "studentId": 3,
+    "assignmentId": 1,
+    "submittedAt": "2024-01-18T14:30:00Z",
+    "fileUrl": "/submissions/algebra_quiz.pdf",
+    "status": "graded",
+    "grade": 92
+  },
+  {
+    "id": 2,
+    "studentId": 3,
+    "assignmentId": 2,
+    "submittedAt": null,
+    "fileUrl": null,
+    "status": "not_submitted",
+    "grade": null
+  }
+]
+
+}
+
