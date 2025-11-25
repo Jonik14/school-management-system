@@ -2,6 +2,8 @@
 import React, { useState, useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import StudentDashboardContent from './StudentDashboardContent';
+import Notifications from './Notifications';
+import NotificationSettings from './NotificationSettings';
 import { useAuth } from '../context/AuthContext'; 
 import { 
   faDashboard, 
@@ -46,6 +48,7 @@ const StudentPortal = () => {
     { id: 'grades', label: 'Grades', icon: faChartBar },
     { id: 'schedule', label: 'Schedule', icon: faCalendarAlt },
     { id: 'messages', label: 'Messages', icon: faComments },
+    { id: 'notifications', label: 'Notifications', icon: faBell },
     { id: 'profile', label: 'Profile', icon: faUser }
   ];
 
@@ -156,6 +159,9 @@ const StudentPortal = () => {
       </div>
 
       {/* Main Content */}
+       {activeView === 'notifications' && (
+                        <NotificationSettings />
+                        )}
       <div className="flex-1 flex flex-col overflow-hidden">
         {/* Top Navigation */}
         <header className="bg-white shadow-sm z-40">
@@ -182,10 +188,10 @@ const StudentPortal = () => {
 
             <div className="flex items-center space-x-4">
               <button className="relative p-2 rounded-full hover:bg-gray-100">
-                <FontAwesomeIcon icon={faBell} className="text-gray-600" />
+                <Notifications />
                 <span className="absolute top-0 right-0 w-2 h-2 bg-red-500 rounded-full"></span>
               </button>
-              
+                 
               <button
           onClick={() => {
              // Add logout function from context

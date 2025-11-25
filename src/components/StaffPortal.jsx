@@ -1,8 +1,10 @@
 // src/components/StaffPortal.jsx
 import React, { useState, useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import StaffDashboardContent from './StaffDashboardContent'
+import NotificationSettings from './NotificationSettings';
+import Notifications from './Notifications';
 import { useAuth } from '../context/AuthContext'; // Add this import
-import StaffDashboardContent from './StaffDashboardContent';
 import { 
   faDashboard, 
   faUsers, 
@@ -18,6 +20,7 @@ import {
 } from '@fortawesome/free-solid-svg-icons';
 
 const StaffPortal = () => {
+  
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [activeView, setActiveView] = useState('dashboard');
   const [stats, setStats] = useState({
@@ -26,6 +29,8 @@ const StaffPortal = () => {
     assignmentsPending: 12,
     attendanceRate: '94%'
   });
+
+  
 
   // Simulate real-time updates
   useEffect(() => {
@@ -46,6 +51,7 @@ const StaffPortal = () => {
     { id: 'attendance', label: 'Attendance', icon: faChartLine },
     { id: 'schedule', label: 'Schedule', icon: faCalendarAlt },
     { id: 'messages', label: 'Messages', icon: faComments },
+    { id: 'notifications', label: 'Notifications', icon: faBell },
     { id: 'settings', label: 'Settings', icon: faCog }
   ];
 
@@ -113,6 +119,10 @@ const StaffPortal = () => {
       </div>
 
       {/* Main Content */}
+      {activeView === 'notifications' && (
+                              <NotificationSettings />
+                            )}
+              
       <div className="flex-1 flex flex-col overflow-hidden">
         {/* Top Navigation */}
         <header className="bg-white shadow-sm z-40">
@@ -138,11 +148,8 @@ const StaffPortal = () => {
             </div>
 
             <div className="flex items-center space-x-4">
-              <button className="relative p-2 rounded-full hover:bg-gray-100">
-                <FontAwesomeIcon icon={faBell} className="text-gray-600" />
-                <span className="absolute top-0 right-0 w-2 h-2 bg-red-500 rounded-full"></span>
-              </button>
-              
+             <Notifications />
+                    
               <button
               onClick={() => {
              // Add logout function from context

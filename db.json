@@ -151,127 +151,240 @@
       "gradedAt": "2024-01-16T00:00:00Z"
     }
   ],
-
-
   "enrollments": [
-  {
-    "id": 1,
-    "studentId": 3,
-    "courseId": 1
-  },
-  {
-    "id": 2,
-    "studentId": 3,
-    "courseId": 2
-  }
-],
-
-
-"staff": [
-  {
-    "id": 2,
-    "userId": 2,
-    "subjects": ["Mathematics", "Advanced Math"],
-    "classes": ["Grade 10-A", "Grade 11-B", "Grade 9-C"],
-    "office": "Room 205",
-    "phoneExtension": "456"
-  }
-],
-"classes": [
-  {
-    "id": 1,
-    "name": "Grade 10-A Mathematics",
-    "teacherId": 2,
-    "subject": "Mathematics",
-    "schedule": "Mon, Wed, Fri 8:00-9:30",
-    "room": "Room 201",
-    "studentCount": 28
-  },
-  {
-    "id": 2,
-    "name": "Grade 11-B Advanced Math",
-    "teacherId": 2,
-    "subject": "Advanced Math",
-    "schedule": "Tue, Thu 9:45-11:15",
-    "room": "Room 205",
-    "studentCount": 22
-  }
-],
-"studentAssignments": [
-  {
-    "id": 1,
-    "assignmentId": 1,
-    "studentId": 3,
-    "submitted": true,
-    "submittedAt": "2024-01-18T14:30:00Z",
-    "grade": 92,
-    "feedback": "Excellent work!"
-  },
-  {
-    "id": 2,
-    "assignmentId": 1,
-    "studentId": 4,
-    "submitted": false,
-    "submittedAt": null,
-    "grade": null,
-    "feedback": null
-  }
-],
-
-
-
-"studentEnrollments": [
-  {
-    "id": 1,
-    "studentId": 3,
-    "courseId": 1,
-    "enrolledAt": "2023-09-01T00:00:00Z",
-    "currentGrade": "A-"
-  },
-  {
-    "id": 2,
-    "studentId": 3,
-    "courseId": 2,
-    "enrolledAt": "2023-09-01T00:00:00Z",
-    "currentGrade": "B+"
-  }
-],
-"attendance": [
-  {
-    "id": 1,
-    "studentId": 3,
-    "date": "2024-01-15",
-    "status": "present",
-    "courseId": 1
-  },
-  {
-    "id": 2,
-    "studentId": 3,
-    "date": "2024-01-16",
-    "status": "present",
-    "courseId": 2
-  }
-],
-"submissions": [
-  {
-    "id": 1,
-    "studentId": 3,
-    "assignmentId": 1,
-    "submittedAt": "2024-01-18T14:30:00Z",
-    "fileUrl": "/submissions/algebra_quiz.pdf",
-    "status": "graded",
-    "grade": 92
-  },
-  {
-    "id": 2,
-    "studentId": 3,
-    "assignmentId": 2,
-    "submittedAt": null,
-    "fileUrl": null,
-    "status": "not_submitted",
-    "grade": null
-  }
-]
-
+    {
+      "id": 1,
+      "studentId": 3,
+      "courseId": 1
+    },
+    {
+      "id": 2,
+      "studentId": 3,
+      "courseId": 2
+    }
+  ],
+  "staff": [
+    {
+      "id": 2,
+      "userId": 2,
+      "subjects": [
+        "Mathematics",
+        "Advanced Math"
+      ],
+      "classes": [
+        "Grade 10-A",
+        "Grade 11-B",
+        "Grade 9-C"
+      ],
+      "office": "Room 205",
+      "phoneExtension": "456"
+    }
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "name": "Grade 10-A Mathematics",
+      "teacherId": 2,
+      "subject": "Mathematics",
+      "schedule": "Mon, Wed, Fri 8:00-9:30",
+      "room": "Room 201",
+      "studentCount": 28
+    },
+    {
+      "id": 2,
+      "name": "Grade 11-B Advanced Math",
+      "teacherId": 2,
+      "subject": "Advanced Math",
+      "schedule": "Tue, Thu 9:45-11:15",
+      "room": "Room 205",
+      "studentCount": 22
+    }
+  ],
+  "studentAssignments": [
+    {
+      "id": 1,
+      "assignmentId": 1,
+      "studentId": 3,
+      "submitted": true,
+      "submittedAt": "2024-01-18T14:30:00Z",
+      "grade": 92,
+      "feedback": "Excellent work!"
+    },
+    {
+      "id": 2,
+      "assignmentId": 1,
+      "studentId": 4,
+      "submitted": false,
+      "submittedAt": null,
+      "grade": null,
+      "feedback": null
+    }
+  ],
+  "studentEnrollments": [
+    {
+      "id": 1,
+      "studentId": 3,
+      "courseId": 1,
+      "enrolledAt": "2023-09-01T00:00:00Z",
+      "currentGrade": "A-"
+    },
+    {
+      "id": 2,
+      "studentId": 3,
+      "courseId": 2,
+      "enrolledAt": "2023-09-01T00:00:00Z",
+      "currentGrade": "B+"
+    }
+  ],
+  "attendance": [
+    {
+      "id": 1,
+      "studentId": 3,
+      "date": "2024-01-15",
+      "status": "present",
+      "courseId": 1
+    },
+    {
+      "id": 2,
+      "studentId": 3,
+      "date": "2024-01-16",
+      "status": "present",
+      "courseId": 2
+    }
+  ],
+  "submissions": [
+    {
+      "id": 1,
+      "studentId": 3,
+      "assignmentId": 1,
+      "submittedAt": "2024-01-18T14:30:00Z",
+      "fileUrl": "/submissions/algebra_quiz.pdf",
+      "status": "graded",
+      "grade": 92
+    },
+    {
+      "id": 2,
+      "studentId": 3,
+      "assignmentId": 2,
+      "submittedAt": null,
+      "fileUrl": null,
+      "status": "not_submitted",
+      "grade": null
+    }
+  ],
+  "parentChildren": [
+    {
+      "id": 1,
+      "parentId": 4,
+      "studentId": 3,
+      "relationship": "Mother"
+    }
+  ],
+  "parentMessages": [
+    {
+      "id": 1,
+      "parentId": 4,
+      "teacherId": 2,
+      "subject": "Mathematics Progress",
+      "message": "I wanted to discuss Emma's recent performance in mathematics class.",
+      "sentAt": "2024-01-15T10:30:00Z",
+      "status": "unread"
+    }
+  ],
+  "childProgress": [
+    {
+      "id": 1,
+      "studentId": 3,
+      "parentId": 4,
+      "subject": "Mathematics",
+      "currentGrade": "A-",
+      "trend": "improving",
+      "lastUpdated": "2024-01-16T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "studentId": 3,
+      "parentId": 4,
+      "subject": "Physics",
+      "currentGrade": "B+",
+      "trend": "stable",
+      "lastUpdated": "2024-01-16T00:00:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 3,
+      "type": "grade",
+      "title": "New Grade Posted",
+      "message": "Your Mathematics quiz has been graded: A-",
+      "relatedId": 1,
+      "read": false,
+      "createdAt": "2024-01-16T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "type": "assignment",
+      "title": "Assignment Due Soon",
+      "message": "Physics Lab Report due in 2 days",
+      "relatedId": 2,
+      "read": false,
+      "createdAt": "2024-01-16T09:15:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 4,
+      "type": "attendance",
+      "title": "Attendance Alert",
+      "message": "Your child Emma was marked absent today",
+      "relatedId": null,
+      "read": false,
+      "createdAt": "2024-01-16T08:45:00Z"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "type": "application",
+      "title": "New Application",
+      "message": "Michael Johnson submitted an application",
+      "relatedId": 1,
+      "read": true,
+      "createdAt": "2024-01-15T14:20:00Z"
+    }
+  ],
+  "notificationSettings": [
+    {
+      "id": 1,
+      "userId": 3,
+      "emailNotifications": true,
+      "pushNotifications": true,
+      "gradeUpdates": true,
+      "assignmentAlerts": true,
+      "attendanceAlerts": true,
+      "messageAlerts": true
+    },
+    {
+      "id": "2cef",
+      "userId": 2,
+      "emailNotifications": true,
+      "pushNotifications": true,
+      "gradeUpdates": true,
+      "assignmentAlerts": true,
+      "attendanceAlerts": true,
+      "messageAlerts": true,
+      "eventReminders": true
+    },
+    {
+      "id": "f0c1",
+      "userId": 1,
+      "emailNotifications": true,
+      "pushNotifications": true,
+      "gradeUpdates": true,
+      "assignmentAlerts": true,
+      "attendanceAlerts": true,
+      "messageAlerts": true,
+      "eventReminders": true
+    }
+  ]
 }
-

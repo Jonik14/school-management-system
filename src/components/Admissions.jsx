@@ -1,5 +1,6 @@
 // src/components/Admissions.jsx
 import React, { useState } from 'react';
+import { NotificationService } from '../utils/notifications';
 
 const Admissions = () => {
   const [formData, setFormData] = useState({
@@ -30,18 +31,10 @@ const handleSubmit = async (e) => {
   setSubmitStatus(null);
 
   try {
-    await apiService.submitAdmission(formData);
-    setSubmitStatus('success');
-    setFormData({
-      firstName: '',
-      lastName: '',
-      email: '',
-      phone: '',
-      birthDate: '',
-      grade: '',
-      program: '',
-      message: ''
-    });
+    await NotificationService.createApplicationNotification(
+  1, // Admin user ID
+  `${formData.firstName} ${formData.lastName}`
+);
   } catch (error) {
     setSubmitStatus('error');
     console.error('Failed to submit application:', error);

@@ -192,6 +192,72 @@ async submitGrade(submissionId, gradeData) {
 }
 
 
+// Add to src/services/api.js
+// Parent methods
+async getParentChildren(parentId) {
+  return await this.request(`/parentChildren?parentId=${parentId}`);
+}
+
+async getChildProgress(studentId) {
+  return await this.request(`/childProgress?studentId=${studentId}`);
+}
+
+async getParentMessages(parentId) {
+  return await this.request(`/parentMessages?parentId=${parentId}`);
+}
+
+async sendMessageToTeacher(messageData) {
+  return await this.request('/parentMessages', {
+    method: 'POST',
+    body: JSON.stringify(messageData),
+  });
+}
+
+// Add to src/services/api.js
+// Notification methods
+async getNotifications() {
+  return await this.request('/notifications');
+}
+
+async getNotificationSettings() {
+  return await this.request('/notificationSettings');
+}
+
+async updateNotification(id, data) {
+  return await this.request(`/notifications/${id}`, {
+    method: 'PATCH',
+    body: JSON.stringify(data),
+  });
+}
+
+async deleteNotification(id) {
+  return await this.request(`/notifications/${id}`, {
+    method: 'DELETE',
+  });
+}
+
+async updateNotificationSettings(id, data) {
+  return await this.request(`/notificationSettings/${id}`, {
+    method: 'PATCH',
+    body: JSON.stringify(data),
+  });
+}
+
+async createNotificationSettings(data) {
+  return await this.request('/notificationSettings', {
+    method: 'POST',
+    body: JSON.stringify(data),
+  });
+}
+
+// Method to create new notifications (for other components to use)
+async createNotification(notificationData) {
+  return await this.request('/notifications', {
+    method: 'POST',
+    body: JSON.stringify(notificationData),
+  });
+}
+
 }
 
 

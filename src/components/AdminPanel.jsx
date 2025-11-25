@@ -1,6 +1,8 @@
 // src/components/AdminPanel.jsx
 import React, { useState, useEffect } from 'react';
 import AdminDashboardContent from './AdminDashboardContent';
+import NotificationSettings from './NotificationSettings';
+import Notifications from './Notifications';
 import { useAuth } from '../context/AuthContext'; // Add this import
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { 
@@ -45,6 +47,7 @@ const AdminPanel = () => {
     { id: 'teachers', label: 'Teachers', icon: faGraduationCap },
     { id: 'admissions', label: 'Admissions', icon: faUserPlus },
     { id: 'analytics', label: 'Analytics', icon: faChartLine },
+    { id: 'notifications', label: 'Notifications', icon: faBell },
     { id: 'settings', label: 'Settings', icon: faCog }
   ];
 
@@ -93,9 +96,13 @@ const AdminPanel = () => {
       </div>
 
       {/* Main Content */}
+       {activeView === 'notifications' && (
+  <NotificationSettings />
+)}
       <div className="flex-1 flex flex-col overflow-hidden">
         {/* Top Navigation */}
         <header className="bg-white shadow-sm z-40">
+         
           <div className="flex items-center justify-between px-6 py-4">
             <div className="flex items-center">
               <button 
@@ -118,10 +125,7 @@ const AdminPanel = () => {
             </div>
 
             <div className="flex items-center space-x-4">
-              <button className="relative p-2 rounded-full hover:bg-gray-100">
-                <FontAwesomeIcon icon={faBell} className="text-gray-600" />
-                <span className="absolute top-0 right-0 w-2 h-2 bg-red-500 rounded-full"></span>
-              </button>
+              <Notifications />
               
               <div className="flex items-center space-x-3">
                 <div className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center">
