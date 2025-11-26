@@ -1,6 +1,7 @@
 // src/components/About.jsx
 import React from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import children from '../assets/children.jpg';
 import { 
   faAward, 
   faUsers, 
@@ -34,34 +35,34 @@ const About = () => {
 
   const timeline = [
     {
-      year: '1998',
+      year: '2006',
       title: 'Foundation',
-      description: 'EduManage School was founded with a vision to revolutionize education.',
+      description: 'Our school was established with a vision to provide quality education and excellence. We believe in nurturing young minds and fostering a love for learning.',
       icon: '🏛️'
     },
     {
-      year: '2005',
-      title: 'First Expansion',
-      description: 'Opened our second campus and introduced STEM programs.',
+      year: '2008',
+      title: 'First Graduating Class',
+      description: 'We celebrated our first batch of graduates who achieved remarkable success in their exams. Their accomplishments set a high standard for future students.',
       icon: '🚀'
     },
     {
       year: '2012',
-      title: 'International Recognition',
-      description: 'Achieved international accreditation and global partnerships.',
+      title: 'New Facility Building',
+      description: 'Expanded our facilities with a new state-of-the-art building and science labs. We are committed to providing the best resources for our students.',
       icon: '🌍'
     },
     {
       year: '2018',
       title: 'Digital Transformation',
-      description: 'Implemented comprehensive digital learning platforms.',
+      description: 'Implemented comprehensive digital learning platforms and remote education capabilities. We embraced technology to enhance the learning experience and ensure continuity during challenging times.',
       icon: '💻'
     },
     {
-      year: '2023',
-      title: '25th Anniversary',
-      description: 'Celebrated 25 years of educational excellence and innovation.',
-      icon: '🎉'
+      year: '2022',
+      title: 'Excellence Recognition',
+      description: 'Awarded as the top-performing school in the region for academic achievements. This recognition reflects our dedication to excellence and the hard work of our students and staff.',
+      icon: '🎖️'
     }
   ];
 
@@ -83,7 +84,7 @@ const About = () => {
           {/* About Content */}
           <div>
             <h3 className="text-2xl font-bold text-gray-900 mb-6">
-              Building Brighter Futures Since 1998
+              Building Brighter Futures Since 2006
             </h3>
             <p className="text-gray-600 mb-6">
               Our school was founded with a vision to create an educational environment 
@@ -98,7 +99,7 @@ const About = () => {
 
             <div className="grid grid-cols-2 gap-6">
               <div className="bg-blue-50 p-4 rounded-lg">
-                <div className="text-2xl font-bold text-blue-600">25+</div>
+                <div className="text-2xl font-bold text-blue-600">18+</div>
                 <div className="text-sm text-gray-600">Years of Excellence</div>
               </div>
               <div className="bg-green-50 p-4 rounded-lg">
@@ -111,7 +112,7 @@ const About = () => {
           {/* About Image */}
           <div className="relative">
             <img
-              src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+              src={children}
               alt="School campus"
               className="rounded-2xl shadow-xl w-full h-64 md:h-80 object-cover"
             />

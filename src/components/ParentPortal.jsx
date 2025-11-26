@@ -1,6 +1,8 @@
 // src/components/ParentPortal.jsx
 import React, { useState, useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import NotificationSettings from './NotificationSettings';
+import Notifications from './Notifications';
 import ParentDashboardContent from './ParentDashboardContent';
 import { useAuth } from '../context/AuthContext'; // Add this import
 import { 
@@ -66,6 +68,7 @@ const ParentPortal = () => {
     { id: 'attendance', label: 'Attendance', icon: faUserGraduate },
     { id: 'fees', label: 'Fee Management', icon: faMoneyBill },
     { id: 'schedule', label: 'School Calendar', icon: faCalendarAlt },
+    { id: 'notifications', label: 'Notifications', icon: faBell },
     { id: 'messages', label: 'Communication', icon: faComments },
     { id: 'settings', label: 'Settings', icon: faCog }
   ];
@@ -178,6 +181,9 @@ const ParentPortal = () => {
       </div>
 
       {/* Main Content */}
+      {activeView === 'notifications' && (
+  <NotificationSettings />
+)}
       <div className="flex-1 flex flex-col overflow-hidden">
         {/* Top Navigation */}
         <header className="bg-white shadow-sm z-40">
@@ -200,8 +206,8 @@ const ParentPortal = () => {
 
             <div className="flex items-center space-x-4">
               <button className="relative p-2 rounded-full hover:bg-gray-100">
-                <FontAwesomeIcon icon={faBell} className="text-gray-600" />
-                <span className="absolute top-0 right-0 w-2 h-2 bg-red-500 rounded-full"></span>
+               <Notifications />
+                
               </button>
               
               <button
